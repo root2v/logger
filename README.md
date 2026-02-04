@@ -204,7 +204,6 @@ cmake_minimum_required(VERSION 3.16)
 
 project(logger_demo C)
 
-# 可选：默认用较新的C标准（你的代码用到localtime_r等，C11更稳）
 set(CMAKE_C_STANDARD 11)
 set(CMAKE_C_STANDARD_REQUIRED ON)
 set(CMAKE_C_EXTENSIONS OFF)
@@ -219,12 +218,12 @@ target_include_directories(logger
         ${CMAKE_CURRENT_SOURCE_DIR}
 )
 
-# Linux/POSIX: 给一些常用的特性宏（可选，但推荐）
+# 常用的特性宏
 if(UNIX AND NOT APPLE)
     target_compile_definitions(logger PRIVATE _POSIX_C_SOURCE=200809L)
 endif()
 
-# 编译警告（按需）
+# 编译警告
 if(MSVC)
     target_compile_options(logger PRIVATE /W4)
 else()
