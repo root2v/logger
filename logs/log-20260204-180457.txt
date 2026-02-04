@@ -1,0 +1,3 @@
+[2026-02-04 18:04:57] [INFO] [PID:516] [SYSTEM] System start
+[2026-02-04 18:04:57] [ERROR] [PID:516] [SD_CARD] Mount failed
+[2026-02-04 18:04:57] [CRIT] [PID:516] [CRASH] Program crashed, signal=11

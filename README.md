@@ -3,8 +3,8 @@
 - Writer：567
 - Date：2026/02/03
 - Version：v1.2
-- Blog：www.rootx.space
-- Github：
+- Blog：[rootx-space](www.rootx.space)
+- Github：[root2v/logger](https://github.com/root2v/logger)
 
 # 1. 框架
 ## 1.1 日志分级
@@ -247,8 +247,8 @@ cmake --build build -j
 ```
 
 Ubuntu运行结果（ZYNQ就不再测试了，结果相同）
-![tmpD12B.png](file:///C:%5CUsers%5Crootx%5CAppData%5CLocal%5CTemp%5CtmpD12B.png)
+![tmpD12B.png](https://picture-bed-1328050040.cos.ap-beijing.myqcloud.com/tmpD12B.png)
+
 
 ## 5.2 Git
-
-
+[root2v/logger](https://github.com/root2v/logger)

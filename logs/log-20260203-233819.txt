@@ -1,0 +1,3 @@
+[2026-02-03 23:38:19] [INFO] [PID:587] [SYSTEM] System start
+[2026-02-03 23:38:19] [ERROR] [PID:587] [SD_CARD] Mount failed
+[2026-02-03 23:38:19] [CRIT] [PID:587] [CRASH] Program crashed, signal=11
